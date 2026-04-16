@@ -1,0 +1,17 @@
+.Spinner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  /* animation: spin 800ms linear infinite; */
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

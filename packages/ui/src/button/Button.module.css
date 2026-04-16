@@ -1,0 +1,89 @@
+.Button {
+  appearance: none;
+  border: none;
+  background: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.primary {
+  background-color: #000;
+  color: #fff;
+  border-radius: 8px;
+}
+
+.secondary {
+  background-color: #e7e7e7;
+  color: #000;
+  border-radius: 8px;
+}
+
+.outline {
+  background-color: transparent;
+  color: #000;
+  border: 1px solid #aeaeae;
+  border-radius: 8px;
+}
+
+.ghost {
+  background-color: transparent;
+  color: #000;
+  border-radius: 8px;
+}
+
+.destructive {
+  background-color: rgb(252, 224, 224);
+  color: rgb(142, 0, 0);
+  border-radius: 8px;
+}
+
+.link {
+  background-color: transparent;
+  color: #000;
+  border: none;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.paddingInline {
+  padding-inline: 16px;
+}
+
+.sm {
+  height: 32px;
+}
+
+.md {
+  height: 40px;
+}
+
+.lg {
+  height: 48px;
+}
+
+.iconSm {
+  width: 32px;
+  height: 32px;
+}
+
+.iconMd {
+  width: 40px;
+  height: 40px;
+}
+
+.iconLg {
+  width: 48px;
+  height: 48px;
+}
